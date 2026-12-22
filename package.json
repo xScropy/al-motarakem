@@ -1,0 +1,37 @@
+{
+  "name": "al-motarakem",
+  "productName": "المتراكم",
+  "version": "1.0.0",
+  "description": "Study backlog planner",
+  "author": "al-motarakem",
+  "private": true,
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "test": "node --test",
+    "dist": "electron-builder --win nsis"
+  },
+  "build": {
+    "appId": "com.almotarakem.app",
+    "productName": "المتراكم",
+    "files": [
+      "main.js",
+      "preload.js",
+      "src/**"
+    ],
+    "win": {
+      "target": "nsis"
+    },
+    "nsis": {
+      "artifactName": "al-motarakem-setup-${version}.exe"
+    }
+  },
+  "dependencies": {
+    "jszip": "^3.10.2",
+    "pdf-lib": "^1.17.1"
+  },
+  "devDependencies": {
+    "electron": "^45.8.2",
+    "electron-builder": "^26.18.0"
+  }
+}
