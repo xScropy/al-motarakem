@@ -24,3 +24,9 @@ npm run dist
 ```
 
 The installer is written to `dist/`. Build from a short folder path (for example `C:\dev\al-motarakem`): NSIS fails on paths longer than 260 characters.
+
+## تنزيل الأبلكيشن / Download
+
+[al-motarakem-setup-1.0.0.exe](https://github.com/xScropy/al-motarakem/raw/main/installer/al-motarakem-setup-1.0.0.exe) (Windows)
+
+الملف مش متوقّع رقمياً: لو ظهر تحذير دوس **More info** ثم **Run anyway**.
