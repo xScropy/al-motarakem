@@ -1,32 +1,75 @@
-# المتراكم — Al-Motarakem
+<p align="center"><img src="docs/banner.png" alt="Al-Motarakem: turns your study backlog into a day-by-day plan before the exam"></p>
 
-أبلكيشن ديسكتوب (ويندوز) يعرّفك المتراكم عليك قد إيه، وتذاكر إيه النهارده. بالعربي والإنجليزي، ومن غير إنترنت.
+<p align="center">
+  <a href="https://github.com/xScropy/al-motarakem/releases/latest"><img src="https://img.shields.io/github/v/release/xScropy/al-motarakem?style=flat-square&label=release" alt="Latest release"></a>
+  <a href="https://github.com/xScropy/al-motarakem/releases"><img src="https://img.shields.io/github/downloads/xScropy/al-motarakem/total?style=flat-square" alt="Downloads"></a>
+  <img src="https://img.shields.io/badge/platform-Windows-444?style=flat-square" alt="Platform: Windows">
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-444?style=flat-square" alt="License: MIT"></a>
+  <a href="https://github.com/xScropy/al-motarakem"><img src="https://img.shields.io/github/stars/xScropy/al-motarakem?style=flat-square" alt="Stars"></a>
+</p>
 
-A Windows desktop study-backlog planner: add subjects, exam dates and material (files or paper page ranges) and get a day-by-day plan. Arabic and English, fully offline.
+<p align="center">
+  <a href="#install">Download</a> ·
+  <a href="#features">Features</a> ·
+  <a href="#screenshots">Screenshots</a> ·
+  <a href="#build-from-source">Build</a> ·
+  <a href="README.ar.md">العربية</a>
+</p>
 
-## التشغيل / Run
+# Al-Motarakem · المتراكم
 
-```
+*Motarakem* is the pile of lectures you have not studied yet. Tell the app your exams and your material, and it tells you **which pages to study today**, so the pile is gone before the exam.
+
+## Features
+
+- **A plan for every day.** Subjects with the nearest exam come first, down to the page numbers.
+- **Files and paper books.** Add files, or page ranges from a printed book.
+- **Planned at your pace.** Set your hours a day, your days off and how fast you read each subject.
+- **Adjusts as you go.** Finish early, or stop halfway and enter the page you reached. The plan recalculates.
+- **An honest summary.** Pages left, hours needed and days to each exam, with a warning when the time is not enough.
+- **Fully offline**, in Arabic and English.
+
+## Screenshots
+
+<table>
+  <tr>
+    <td width="50%"><img src="docs/screenshots/en-1.png" alt="Today"><br><sub>Today</sub></td>
+    <td width="50%"><img src="docs/screenshots/en-2.png" alt="Summary and day-by-day plan"><br><sub>Summary and day-by-day plan</sub></td>
+  </tr>
+  <tr>
+    <td width="50%"><img src="docs/screenshots/en-3.png" alt="Subjects and material"><br><sub>Subjects and material</sub></td>
+    <td width="50%"><img src="docs/screenshots/en-4.png" alt="Settings"><br><sub>Settings</sub></td>
+  </tr>
+</table>
+
+<p align="center"><sub>Screens show sample data.</sub></p>
+
+## Install
+
+1. Download [al-motarakem-setup-1.0.0.exe](https://github.com/xScropy/al-motarakem/raw/main/installer/al-motarakem-setup-1.0.0.exe) (Windows, about 118 MB).
+2. Run it.
+
+The file is not code-signed. If Windows SmartScreen appears, choose **More info**, then **Run anyway**.
+
+## Build from source
+
+You need Node.js.
+
+```bash
 npm install
-npm start
+npm start        # run the app
+npm test         # planner and page-counting tests
+npm run dist     # make the installer in dist/
 ```
 
-## الاختبارات / Tests
+Build from a short folder path such as `C:\dev\al-motarakem`. The installer tool, NSIS, fails on paths longer than 260 characters.
 
-```
-npm test
-```
+## Contributing
 
-## ملف التثبيت / Installer
+Bug reports and ideas are welcome in [Issues](https://github.com/xScropy/al-motarakem/issues). For code, open a pull request that does one thing and says how you tested it.
 
-```
-npm run dist
-```
+If this is useful to you, a star helps other people find it.
 
-The installer is written to `dist/`. Build from a short folder path (for example `C:\dev\al-motarakem`): NSIS fails on paths longer than 260 characters.
+## License
 
-## تنزيل الأبلكيشن / Download
-
-[al-motarakem-setup-1.0.0.exe](https://github.com/xScropy/al-motarakem/raw/main/installer/al-motarakem-setup-1.0.0.exe) (Windows)
-
-الملف مش متوقّع رقمياً: لو ظهر تحذير دوس **More info** ثم **Run anyway**.
+[MIT](LICENSE) © xScropy
