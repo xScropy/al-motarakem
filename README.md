@@ -22,23 +22,51 @@
 
 ## Features
 
-- **A plan for every day.** Subjects with the nearest exam come first, down to the page numbers.
-- **Files and paper books.** Add files, or page ranges from a printed book.
+### The plan
+- **Which pages, every day.** Subjects with the nearest exam come first, down to the page numbers.
 - **Planned at your pace.** Set your hours a day, your days off and how fast you read each subject.
-- **Adjusts as you go.** Finish early, or stop halfway and enter the page you reached. The plan recalculates.
-- **An honest summary.** Pages left, hours needed and days to each exam, with a warning when the time is not enough.
-- **Fully offline**, in Arabic and English.
+- **A warning in time.** If the hours are not enough, you see how many pages will be left and the least hours a day that would work.
+
+### Your material
+- **Files and paper books.** Upload files, or add a printed book by its page numbers.
+- **Only the pages you need.** Use several page ranges for one book, such as 20–90 and 120–160.
+- If a file's pages cannot be counted, the app tells you and lets you enter them.
+
+### While you study
+- Press **Done**, or stop halfway and enter the page you reached. The rest is planned again.
+- **Undo** anything you marked by mistake.
+- A summary of total, finished and remaining pages, study hours and days to each exam.
+
+### Comfortable to use
+- **Light and dark**, following your Windows setting.
+- **Arabic and English**, switched with one button.
+- Fully offline. If the data file is ever damaged, a copy is kept instead of overwriting it.
 
 ## Screenshots
 
 <table>
   <tr>
-    <td width="50%"><img src="docs/screenshots/en-1.png" alt="Today"><br><sub>Today</sub></td>
-    <td width="50%"><img src="docs/screenshots/en-2.png" alt="Summary and day-by-day plan"><br><sub>Summary and day-by-day plan</sub></td>
+    <th width="50%">Light</th>
+    <th width="50%">Dark</th>
   </tr>
   <tr>
-    <td width="50%"><img src="docs/screenshots/en-3.png" alt="Subjects and material"><br><sub>Subjects and material</sub></td>
-    <td width="50%"><img src="docs/screenshots/en-4.png" alt="Settings"><br><sub>Settings</sub></td>
+    <td width="50%"><img src="docs/screenshots/today.png" alt="Today"><br><sub>Today</sub></td>
+    <td width="50%"><img src="docs/screenshots/today-dark.png" alt="Today, dark"><br><sub>Today, dark</sub></td>
+  </tr>
+  <tr>
+    <td width="50%"><img src="docs/screenshots/summary.png" alt="Summary and day-by-day plan"><br><sub>Summary and day-by-day plan</sub></td>
+    <td width="50%"><img src="docs/screenshots/summary-dark.png" alt="Summary and day-by-day plan, dark"><br><sub>Summary and day-by-day plan, dark</sub></td>
+  </tr>
+  <tr>
+    <td width="50%"><img src="docs/screenshots/subjects.png" alt="Subjects and material"><br><sub>Subjects and material</sub></td>
+    <td width="50%"><img src="docs/screenshots/subjects-dark.png" alt="Subjects and material, dark"><br><sub>Subjects and material, dark</sub></td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <td width="50%"><img src="docs/screenshots/warning.png" alt="A warning when the time is not enough"><br><sub>A warning when the time is not enough</sub></td>
+    <td width="50%"><img src="docs/screenshots/settings.png" alt="Settings"><br><sub>Settings</sub></td>
   </tr>
 </table>
 
